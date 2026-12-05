@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="Moodboard of typography and color swatches">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f4f1ea"/>
+      <stop offset="1" stop-color="#d7d2ff"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7363ff"/><stop offset="1" stop-color="#b59cff"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1dcbb8"/><stop offset="1" stop-color="#b7f7e7"/>
+    </linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#19173d" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="900" height="620" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <rect x="52" y="54" width="476" height="512" rx="26" fill="#141124"/>
+    <rect x="566" y="54" width="282" height="244" rx="26" fill="url(#violet)"/>
+    <rect x="566" y="322" width="282" height="244" rx="26" fill="#fff" fill-opacity=".62"/>
+  </g>
+  <text x="92" y="140" fill="#f5f0ff" font-family="Georgia,serif" font-size="72" font-weight="700" letter-spacing="-4">Form</text>
+  <text x="92" y="208" fill="#b8aeff" font-family="Georgia,serif" font-size="72" font-style="italic" letter-spacing="-4">follows</text>
+  <text x="92" y="276" fill="#f5f0ff" font-family="Georgia,serif" font-size="72" font-weight="700" letter-spacing="-4">feeling.</text>
+  <rect x="92" y="332" width="390" height="1" fill="#fff" fill-opacity=".2"/>
+  <text x="92" y="380" fill="#9d94c9" font-family="Inter,Segoe UI,sans-serif" font-size="12" letter-spacing="3">DESIGN LANGUAGE / 04</text>
+  <text x="92" y="438" fill="#e7e2fa" font-family="Inter,Segoe UI,sans-serif" font-size="17">Quiet surfaces. Confident type.</text>
+  <text x="92" y="465" fill="#8f87b5" font-family="Inter,Segoe UI,sans-serif" font-size="14">Pill shapes and generous rhythm create calm.</text>
+  <g>
+    <circle cx="102" cy="516" r="18" fill="#8b7cff"/>
+    <circle cx="148" cy="516" r="18" fill="#39d8c7"/>
+    <circle cx="194" cy="516" r="18" fill="#ffb85c"/>
+    <circle cx="240" cy="516" r="18" fill="#ff6f9c"/>
+    <circle cx="286" cy="516" r="18" fill="#f2efff"/>
+    <circle cx="332" cy="516" r="18" fill="#514a76"/>
+  </g>
+  <text x="596" y="102" fill="#fff" fill-opacity=".72" font-family="Inter,Segoe UI,sans-serif" font-size="11" letter-spacing="2">PRIMARY GRADIENT</text>
+  <text x="596" y="150" fill="#fff" font-family="Inter,Segoe UI,sans-serif" font-size="30" font-weight="650" letter-spacing="-1">Electric calm</text>
+  <path d="M596 242c36-52 68-52 104 0s67 52 112 0" stroke="#fff" stroke-opacity=".5" stroke-width="2" fill="none"/>
+  <text x="596" y="370" fill="#282044" font-family="Inter,Segoe UI,sans-serif" font-size="11" letter-spacing="2">RADIUS SYSTEM</text>
+  <g fill="none" stroke="#3c315d" stroke-opacity=".32">
+    <rect x="596" y="392" width="60" height="60" rx="8"/><rect x="670" y="392" width="60" height="60" rx="16"/>
+    <rect x="744" y="392" width="60" height="60" rx="24"/>
+  </g>
+  <text x="596" y="506" fill="#2e2548" font-family="Inter,Segoe UI,sans-serif" font-size="17" font-weight="600">8 · 16 · 24</text>
+  <text x="596" y="532" fill="#61577f" font-family="Inter,Segoe UI,sans-serif" font-size="13">Soft geometry at every scale.</text>
+</svg>

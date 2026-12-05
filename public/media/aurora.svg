@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Aurora interface concept artwork">
+  <defs>
+    <radialGradient id="sky" cx="0" cy="0" r="1" gradientTransform="translate(660 120) rotate(135) scale(680 510)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#31256d"/>
+      <stop offset=".48" stop-color="#111529"/>
+      <stop offset="1" stop-color="#080b14"/>
+    </radialGradient>
+    <linearGradient id="aurora" x1="160" y1="80" x2="780" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7cf3e0" stop-opacity=".9"/>
+      <stop offset=".45" stop-color="#8a7cff" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#ff7cc8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffffff" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".03"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="42"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <g filter="url(#blur)" opacity=".95">
+    <path d="M110 300C260 80 430 130 505 210c85 92 194-52 345 20v240H110V300Z" fill="url(#aurora)"/>
+    <ellipse cx="735" cy="128" rx="210" ry="86" fill="#5f4bff" opacity=".5"/>
+    <ellipse cx="248" cy="360" rx="240" ry="90" fill="#1ed7c5" opacity=".25"/>
+  </g>
+  <g filter="url(#soft)" opacity=".55">
+    <path d="M190 338c114-148 209-137 278-66 63 65 134 28 257-26" stroke="#d9fffb" stroke-width="2" fill="none"/>
+    <path d="M170 372c128-128 220-110 292-42 74 70 153 18 286-18" stroke="#b7aaff" stroke-width="1.5" fill="none"/>
+  </g>
+  <g transform="translate(318 118)">
+    <rect width="495" height="326" rx="24" fill="#0b0f1b" fill-opacity=".72" stroke="#ffffff" stroke-opacity=".16"/>
+    <rect x="1" y="1" width="493" height="44" rx="23" fill="url(#panel)"/>
+    <circle cx="25" cy="23" r="5" fill="#ff6b8a"/>
+    <circle cx="43" cy="23" r="5" fill="#ffc857"/>
+    <circle cx="61" cy="23" r="5" fill="#42dda0"/>
+    <rect x="24" y="70" width="122" height="232" rx="12" fill="#ffffff" fill-opacity=".05"/>
+    <rect x="42" y="89" width="66" height="8" rx="4" fill="#ffffff" fill-opacity=".25"/>
+    <rect x="42" y="111" width="86" height="7" rx="3.5" fill="#8b7cff" fill-opacity=".85"/>
+    <rect x="42" y="130" width="74" height="7" rx="3.5" fill="#ffffff" fill-opacity=".13"/>
+    <rect x="42" y="149" width="90" height="7" rx="3.5" fill="#ffffff" fill-opacity=".13"/>
+    <rect x="42" y="168" width="58" height="7" rx="3.5" fill="#ffffff" fill-opacity=".13"/>
+    <rect x="42" y="205" width="78" height="8" rx="4" fill="#ffffff" fill-opacity=".2"/>
+    <rect x="42" y="227" width="62" height="7" rx="3.5" fill="#ffffff" fill-opacity=".11"/>
+    <rect x="170" y="72" width="299" height="230" rx="14" fill="#ffffff" fill-opacity=".035"/>
+    <circle cx="198" cy="102" r="13" fill="#7c6cff"/>
+    <rect x="220" y="94" width="74" height="8" rx="4" fill="#ffffff" fill-opacity=".48"/>
+    <rect x="220" y="108" width="42" height="6" rx="3" fill="#ffffff" fill-opacity=".2"/>
+    <rect x="198" y="132" width="224" height="7" rx="3.5" fill="#ffffff" fill-opacity=".19"/>
+    <rect x="198" y="148" width="188" height="7" rx="3.5" fill="#ffffff" fill-opacity=".12"/>
+    <rect x="198" y="174" width="206" height="52" rx="10" fill="#8b7cff" fill-opacity=".12" stroke="#8b7cff" stroke-opacity=".4"/>
+    <rect x="211" y="186" width="122" height="7" rx="3.5" fill="#b6aeff" fill-opacity=".9"/>
+    <rect x="211" y="202" width="172" height="6" rx="3" fill="#ffffff" fill-opacity=".16"/>
+    <rect x="170" y="266" width="299" height="22" rx="8" fill="#ffffff" fill-opacity=".07"/>
+    <rect x="181" y="273" width="102" height="7" rx="3.5" fill="#ffffff" fill-opacity=".14"/>
+  </g>
+  <g fill="#ffffff" opacity=".7">
+    <circle cx="98" cy="94" r="1.5"/><circle cx="144" cy="180" r="1"/><circle cx="832" cy="92" r="1.8"/>
+    <circle cx="892" cy="230" r="1.2"/><circle cx="76" cy="248" r="1"/><circle cx="188" cy="62" r="1.1"/>
+  </g>
+  <text x="36" y="500" fill="#ffffff" fill-opacity=".55" font-family="Inter,Segoe UI,sans-serif" font-size="15" letter-spacing="3">NEXCORD / SPATIAL UI STUDY</text>
+</svg>
