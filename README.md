@@ -47,6 +47,17 @@ npm start
 
 The gateway serves the generated `dist/` folder when it exists, so <http://localhost:3001> hosts both the API and the static client. Set `CLIENT_ORIGIN` to a comma-separated list of allowed browser origins when deploying. The Express layer sets `Content-Security-Policy`, `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options`, and a `Permissions-Policy` limited to camera, microphone, and display capture. CORS echoes only configured or local development origins.
 
+### Deploy to Render
+
+The repository includes `render.yaml`, which provisions a free HTTPS web service in Frankfurt that serves the built client and the Socket.IO gateway from one origin.
+
+1. Push this repository to GitHub on the `main` branch.
+2. In Render, choose **New → Blueprint** and select the repository.
+3. Apply the Blueprint. The build runs `npm ci --include=dev && npm run build`; the start command runs `npm start`.
+4. Open the generated `https://<service>.onrender.com` URL.
+
+Render injects `PORT` and `RENDER_EXTERNAL_URL` automatically. The Blueprint also sets `NODE_VERSION=22`, `NODE_ENV=production`, and `VITE_REALTIME=socket`, so the shipped client talks to the gateway over the same origin. Free instances sleep after inactivity, so the first request after a pause can take up to a minute, and in-memory gateway history resets on redeploy.
+
 ---
 
 ## Scripts
