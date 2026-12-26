@@ -1,3 +1,6 @@
+// Resolved against Vite's base path so the build also works from a sub-folder.
+const mediaUrl = (file) => `${import.meta.env?.BASE_URL ?? "/"}media/${file}`;
+
 const BASE_TIME = Date.now();
 
 function at(minutesAgo) {
@@ -688,7 +691,7 @@ export const messages = {
             type: "image",
             name: "spring-moodboard.svg",
             size: 184_000,
-            url: "/media/moodboard.svg",
+            url: mediaUrl("moodboard.svg"),
             alt: "A warm editorial moodboard with violet and mint gradients.",
           },
         ],
@@ -767,7 +770,7 @@ export const messages = {
             type: "image",
             name: "command-palette.svg",
             size: 142_000,
-            url: "/media/terminal.svg",
+            url: mediaUrl("terminal.svg"),
             alt: "A dark command palette interface with code and a green status pill.",
           },
         ],
@@ -796,7 +799,7 @@ export const messages = {
             type: "image",
             name: "workspace-shell.svg",
             size: 201_000,
-            url: "/media/aurora.svg",
+            url: mediaUrl("aurora.svg"),
             alt: "A glassy dark workspace interface floating over an aurora gradient.",
           },
         ],

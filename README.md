@@ -4,6 +4,14 @@ NexCord is a production-style, Discord-inspired community workspace built with *
 
 The UI includes servers, categories and channels, direct and group messages, friends and message requests, optimistic chat with reactions and pins, member/presence views, a detail drawer, a voice dock, full settings flows, keyboard shortcuts, toasts, and responsive drawers for tablet and phone layouts.
 
+**[Open the live demo](https://0dh4m.github.io/demos/nexcord/index.html)** and choose *Preview the demo workspace*. It runs entirely in your browser: replies, presence, and voice participants are simulated.
+
+![The NexCord demo workspace, showing the design-lab channel with a shared moodboard and the member list](docs/screenshots/workspace.png)
+
+| Create an account | Phone layout |
+| --- | --- |
+| <img src="docs/screenshots/auth.png" alt="NexCord account creation screen, with a button that opens the demo workspace" width="560"> | <img src="docs/screenshots/mobile.png" alt="NexCord on a phone-sized screen" width="230"> |
+
 ---
 
 ## Quick start
@@ -68,6 +76,7 @@ Render injects `PORT` and `RENDER_EXTERNAL_URL` automatically. The Blueprint als
 | `npm run dev:server` | Gateway with Node watch mode on port 3001 |
 | `npm run dev:full` | Gateway + client together using `concurrently` |
 | `npm run build` | Production client build into `dist/` |
+| `npm run build:demo` | Browser-only build into `dist-demo/` that works from any sub-folder |
 | `npm start` | Serve `dist/` and the realtime API from Express |
 | `npm test` | Run the Node test suite (`node --test`) |
 | `npm run preview` | Preview the built client with Vite |
@@ -415,4 +424,4 @@ To add a theme, define a `[data-theme="name"]` token block in `theme.css`, add t
 
 ## License
 
-This project is provided as a self-contained demo/reference implementation. Replace the seeded content and add your own license before distributing it.
+Proprietary. See [LICENSE](LICENSE): personal, non-commercial evaluation and portfolio review only.
