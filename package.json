@@ -4,12 +4,19 @@
   "private": true,
   "type": "module",
   "description": "NexCord — a polished, Discord-inspired realtime community workspace.",
+  "author": "Adham Cherkaoui Eddeqaqi (0dh4m)",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/0dh4m/nexcord.git"
+  },
   "scripts": {
     "dev": "vite",
     "dev:client": "vite",
     "dev:server": "node --watch server/index.js",
     "dev:full": "cross-env VITE_REALTIME=socket concurrently -k -n API,WEB -c magenta,cyan \"npm:dev:server\" \"npm:dev:client\"",
     "build": "vite build",
+    "build:demo": "vite build --base=./ --outDir=dist-demo",
     "preview": "vite preview",
     "start": "node server/index.js",
     "test": "node --test tests/*.test.js"

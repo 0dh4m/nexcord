@@ -1231,6 +1231,11 @@
   resize: none;
 }
 
+/* The panel already shows the focus ring. */
+.composer-panel textarea:focus-visible {
+  box-shadow: none;
+}
+
 .composer-panel textarea::placeholder {
   color: var(--text-faint);
 }

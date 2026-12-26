@@ -458,7 +458,10 @@ export class ChatStage {
 
   autoResize(textarea, maxHeight = 180) {
     textarea.style.height = "auto";
-    textarea.style.height = `${Math.min(textarea.scrollHeight, maxHeight)}px`;
+    // scrollHeight is 0 while the app shell is still hidden on first load.
+    if (textarea.scrollHeight > 0) {
+      textarea.style.height = `${Math.min(textarea.scrollHeight, maxHeight)}px`;
+    }
   }
 
   handleComposerInput(textarea) {
@@ -656,8 +659,7 @@ export class ChatStage {
     requestAnimationFrame(() => {
       const textarea = this.textarea();
       if (textarea) {
-        textarea.style.height = "auto";
-        textarea.style.height = `${Math.min(textarea.scrollHeight, 180)}px`;
+        this.autoResize(textarea);
         if (changedConversation) {
           this.scrollToBottom(false);
         }
